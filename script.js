@@ -41,9 +41,9 @@ function getPhaseColor(ratio) {
     // interpolate warning → urgent (Lobstr red 353)
     const t = (0.2 - ratio) / 0.2; // 0→1
     return {
-      hue: lerp(35, 353, t),
-      sat: lerp(90, 85, t),
-      lit: lerp(62, 55, t),
+      hue: lerp(35, 0, t),
+      sat: lerp(90, 100, t),
+      lit: lerp(62, 50, t),
     };
   } else {
     // done: green
