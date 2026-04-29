@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vibe Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scene" id="scene">
+
+    <div class="glow-bg" id="glowBg"></div>
+
+    <header class="header">
+      <span class="logo">Vibe Timer</span>
+    </header>
+
+    <main class="main">
+
+      <!-- Ring -->
+      <div class="ring-wrap" id="ringWrap">
+        <svg class="ring-svg" viewBox="0 0 280 280" id="ringSvg">
+          <circle class="ring-track" cx="140" cy="140" r="120" />
+          <circle class="ring-fill"  cx="140" cy="140" r="120" id="ringFill" />
+        </svg>
+
+        <div class="ring-inner">
+          <div class="time-display" id="timeDisplay">00:00</div>
+          <div class="time-label"  id="timeLabel">set a time</div>
+        </div>
+
+        <!-- burst particles -->
+        <div class="burst" id="burst"></div>
+      </div>
+
+      <!-- Inputs -->
+      <div class="inputs" id="inputs">
+        <div class="input-group">
+          <input type="number" id="minInput" class="time-input" value="0" min="0" max="99" placeholder="0" />
+          <label class="input-label">min</label>
+        </div>
+        <div class="input-sep">:</div>
+        <div class="input-group">
+          <input type="number" id="secInput" class="time-input" value="30" min="0" max="59" placeholder="0" />
+          <label class="input-label">sec</label>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="controls">
+        <button class="btn btn-reset" id="resetBtn" title="Reset">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.5"/>
+          </svg>
+        </button>
+        <button class="btn btn-primary" id="startBtn">Start</button>
+        <button class="btn btn-pause hidden" id="pauseBtn">Pause</button>
+      </div>
+
+    </main>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
