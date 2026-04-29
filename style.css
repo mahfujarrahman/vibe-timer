@@ -3,15 +3,15 @@
 
 /* ── Tokens ──────────────────────────────────────────────── */
 :root {
-  --hue:        260;
+  --hue:        215;
   --sat:        70%;
-  --lit:        65%;
+  --lit:        60%;
   --color:      hsl(var(--hue), var(--sat), var(--lit));
-  --color-dim:  hsl(var(--hue), 40%, 30%);
-  --bg:         hsl(var(--hue), 20%, 7%);
-  --surface:    hsl(var(--hue), 20%, 12%);
-  --text:       hsl(var(--hue), 20%, 92%);
-  --muted:      hsl(var(--hue), 15%, 50%);
+  --color-dim:  hsl(var(--hue), 40%, 20%);
+  --bg:         #080c14;
+  --surface:    #0d1525;
+  --text:       #f0f4f8;
+  --muted:      #5a6a82;
   --radius:     20px;
 
   /* ring */
@@ -31,7 +31,6 @@ body {
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  transition: background 1.2s ease;
 }
 
 /* ── Scene ───────────────────────────────────────────────── */

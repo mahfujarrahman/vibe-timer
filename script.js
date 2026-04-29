@@ -23,27 +23,27 @@ const burst       = document.getElementById('burst');
 
 /* ── Color phases ────────────────────────────────────────── */
 // calm → warning → urgent → done
-// hue: 260 (purple) → 35 (amber) → 0 (red) → 145 (green)
+// hue: 215 (Lobstr navy) → 35 (amber) → 353 (Lobstr red) → 145 (green)
 function getPhaseColor(ratio) {
   // ratio: 1 = full, 0 = empty
   if (ratio > 0.5) {
-    // calm: purple 260
-    return { hue: 260, sat: 70, lit: 65 };
+    // calm: Lobstr navy 215
+    return { hue: 215, sat: 70, lit: 60 };
   } else if (ratio > 0.2) {
     // interpolate calm → warning (amber 35)
     const t = (0.5 - ratio) / 0.3; // 0→1
     return {
-      hue: lerp(260, 35, t),
+      hue: lerp(215, 35, t),
       sat: lerp(70, 90, t),
-      lit: lerp(65, 62, t),
+      lit: lerp(60, 62, t),
     };
   } else if (ratio > 0) {
-    // interpolate warning → urgent (red 0)
+    // interpolate warning → urgent (Lobstr red 353)
     const t = (0.2 - ratio) / 0.2; // 0→1
     return {
-      hue: lerp(35, 0, t),
-      sat: lerp(90, 95, t),
-      lit: lerp(62, 60, t),
+      hue: lerp(35, 353, t),
+      sat: lerp(90, 85, t),
+      lit: lerp(62, 55, t),
     };
   } else {
     // done: green
